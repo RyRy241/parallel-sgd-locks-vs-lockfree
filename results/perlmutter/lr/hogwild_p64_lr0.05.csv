@@ -1,0 +1,3 @@
+tag,mode,threads,batch,lr,seed,rep,n_train,n_test,bind,places,hostname,epoch,progress,interval_time,cum_time,examples,train_loss,train_acc,test_acc,eval_time,flops_per_example,mflops,lock_wait,lock_hold,reduce_time,t_fwd,t_bwd
+lr,hogwild,64,1,0.05,746,0,60000,10000,close,cores,nid004143,1,1,4.718879682,4.718879682,60000,0.1985280544,0.7224666667,0.8294,0.02928360808,1010266,12845.41334,0,0,0,0,0
+lr,hogwild,64,1,0.05,746,0,60000,10000,close,cores,nid004143,2,2,3.580476812,8.299356494,60000,0.0864503547,0.8843166667,0.9325,0.02955051512,1010266,16929.57759,0,0,0,0,0

@@ -1,0 +1,53 @@
+job 62526813 on nid004143 at Thu Dec  3 11:43:16 AM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn.out
+done  lr/serial_lr0.05 (15 s) mode=serial threads=1 batch=1 lr=0.05 train_time=11.6769 final_test_acc=0.941 time_to_target=-1 epochs_to_target=-1
+done  lr/locked_p64_lr0.05 (19 s) mode=locked threads=64 batch=1 lr=0.05 train_time=16.9213 final_test_acc=0.9351 time_to_target=-1 epochs_to_target=-1
+done  lr/hogwild_p64_lr0.05 (10 s) mode=hogwild threads=64 batch=1 lr=0.05 train_time=8.29936 final_test_acc=0.9325 time_to_target=-1 epochs_to_target=-1
+done  lr/serial_lr0.1 (15 s) mode=serial threads=1 batch=1 lr=0.1 train_time=11.8021 final_test_acc=0.9485 time_to_target=-1 epochs_to_target=-1
+done  lr/locked_p64_lr0.1 (19 s) mode=locked threads=64 batch=1 lr=0.1 train_time=16.7574 final_test_acc=0.6763 time_to_target=-1 epochs_to_target=-1
+done  lr/hogwild_p64_lr0.1 (10 s) mode=hogwild threads=64 batch=1 lr=0.1 train_time=8.29355 final_test_acc=0.6752 time_to_target=-1 epochs_to_target=-1
+done  lr/serial_lr0.2 (15 s) mode=serial threads=1 batch=1 lr=0.2 train_time=11.8611 final_test_acc=0.9558 time_to_target=11.8611 epochs_to_target=2
+done  lr/locked_p64_lr0.2 (19 s) mode=locked threads=64 batch=1 lr=0.2 train_time=16.7244 final_test_acc=0.5881 time_to_target=-1 epochs_to_target=-1
+done  lr/hogwild_p64_lr0.2 (11 s) mode=hogwild threads=64 batch=1 lr=0.2 train_time=8.54894 final_test_acc=0.1646 time_to_target=-1 epochs_to_target=-1
+done  lr/serial_lr0.4 (15 s) mode=serial threads=1 batch=1 lr=0.4 train_time=11.7917 final_test_acc=0.9515 time_to_target=11.7917 epochs_to_target=2
+done  lr/locked_p64_lr0.4 (18 s) mode=locked threads=64 batch=1 lr=0.4 train_time=16.4913 final_test_acc=0.0896 time_to_target=-1 epochs_to_target=-1
+done  lr/hogwild_p64_lr0.4 (10 s) mode=hogwild threads=64 batch=1 lr=0.4 train_time=8.28789 final_test_acc=0.0982 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b128_p64_lr0.5 (5 s) mode=reduction threads=64 batch=128 lr=0.5 train_time=3.49998 final_test_acc=0.8065 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b128_p64_lr1 (5 s) mode=reduction threads=64 batch=128 lr=1 train_time=3.45954 final_test_acc=0.8861 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b128_p64_lr2 (6 s) mode=reduction threads=64 batch=128 lr=2 train_time=3.48823 final_test_acc=0.9094 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b128_p64_lr3 (5 s) mode=reduction threads=64 batch=128 lr=3 train_time=3.37498 final_test_acc=0.8361 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b512_p64_lr0.5 (3 s) mode=reduction threads=64 batch=512 lr=0.5 train_time=1.14826 final_test_acc=0.0932 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b512_p64_lr1 (4 s) mode=reduction threads=64 batch=512 lr=1 train_time=1.12622 final_test_acc=0.6768 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b512_p64_lr2 (3 s) mode=reduction threads=64 batch=512 lr=2 train_time=1.15341 final_test_acc=0.7104 time_to_target=-1 epochs_to_target=-1
+done  lr/reduction_b512_p64_lr3 (3 s) mode=reduction threads=64 batch=512 lr=3 train_time=1.14179 final_test_acc=0.636 time_to_target=-1 epochs_to_target=-1
+== chosen learning rates
+# Learning rates chosen by analysis/pick_lr.py from /global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/results/perlmutter/lr
+# (highest test accuracy after the lr-suite runs; accuracy in the comments)
+LR_SERIAL=0.2    # test acc 0.9558
+LR_LOCKED=0.05    # test acc 0.9351
+LR_HOGWILD=0.05    # test acc 0.9325
+LR_REDUCTION_128=2    # test acc 0.9094
+LR_REDUCTION_512=2    # test acc 0.7104
+#
+# all results: mode batch lr final_test_acc
+#   hogwild      1  0.05 0.9325
+#   hogwild      1   0.1 0.6752
+#   hogwild      1   0.2 0.1646
+#   hogwild      1   0.4 0.0982
+#   locked       1  0.05 0.9351
+#   locked       1   0.1 0.6763
+#   locked       1   0.2 0.5881
+#   locked       1   0.4 0.0896
+#   reduction  128   0.5 0.8065
+#   reduction  128     1 0.8861
+#   reduction  128     2 0.9094
+#   reduction  128     3 0.8361
+#   reduction  512   0.5 0.0932
+#   reduction  512     1 0.6768
+#   reduction  512     2 0.7104
+#   reduction  512     3 0.6360
+#   serial       1  0.05 0.9410
+#   serial       1   0.1 0.9485
+#   serial       1   0.2 0.9558
+#   serial       1   0.4 0.9515
+finished at Thu Dec  3 11:46:47 AM PST 2026

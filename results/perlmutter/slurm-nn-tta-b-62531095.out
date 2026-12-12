@@ -1,0 +1,21 @@
+job 62531095 on nid005850 at Thu Dec  3 12:14:00 PM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn.out
+done  tta/reduction_b128_p16_r1 (13 s) mode=reduction threads=16 batch=128 lr=2 train_time=9.32515 final_test_acc=0.9488 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b512_p16_r1 (9 s) mode=reduction threads=16 batch=512 lr=2 train_time=5.44146 final_test_acc=0.9172 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p64_r1 (20 s) mode=reduction threads=64 batch=128 lr=2 train_time=16.9802 final_test_acc=0.9488 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b512_p64_r1 (8 s) mode=reduction threads=64 batch=512 lr=2 train_time=5.75876 final_test_acc=0.9172 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p128_r1 (37 s) mode=reduction threads=128 batch=128 lr=2 train_time=33.5562 final_test_acc=0.9488 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b512_p128_r1 (13 s) mode=reduction threads=128 batch=512 lr=2 train_time=10.1163 final_test_acc=0.9172 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p16_r2 (13 s) mode=reduction threads=16 batch=128 lr=2 train_time=9.31893 final_test_acc=0.8428 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b512_p16_r2 (9 s) mode=reduction threads=16 batch=512 lr=2 train_time=5.43761 final_test_acc=0.8104 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p64_r2 (20 s) mode=reduction threads=64 batch=128 lr=2 train_time=16.8995 final_test_acc=0.8428 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b512_p64_r2 (8 s) mode=reduction threads=64 batch=512 lr=2 train_time=5.45177 final_test_acc=0.8104 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p128_r2 (35 s) mode=reduction threads=128 batch=128 lr=2 train_time=32.4333 final_test_acc=0.8428 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b512_p128_r2 (13 s) mode=reduction threads=128 batch=512 lr=2 train_time=9.117 final_test_acc=0.8104 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p16_r3 (13 s) mode=reduction threads=16 batch=128 lr=2 train_time=9.3039 final_test_acc=0.9504 time_to_target=9.3039 epochs_to_target=10
+done  tta/reduction_b512_p16_r3 (9 s) mode=reduction threads=16 batch=512 lr=2 train_time=5.42841 final_test_acc=0.9173 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p64_r3 (19 s) mode=reduction threads=64 batch=128 lr=2 train_time=16.4359 final_test_acc=0.9504 time_to_target=16.4359 epochs_to_target=10
+done  tta/reduction_b512_p64_r3 (10 s) mode=reduction threads=64 batch=512 lr=2 train_time=5.8616 final_test_acc=0.9173 time_to_target=-1 epochs_to_target=-1
+done  tta/reduction_b128_p128_r3 (41 s) mode=reduction threads=128 batch=128 lr=2 train_time=34.6746 final_test_acc=0.9504 time_to_target=34.6746 epochs_to_target=10
+done  tta/reduction_b512_p128_r3 (12 s) mode=reduction threads=128 batch=512 lr=2 train_time=9.2008 final_test_acc=0.9173 time_to_target=-1 epochs_to_target=-1
+finished at Thu Dec  3 12:19:02 PM PST 2026

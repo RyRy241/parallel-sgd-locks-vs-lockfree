@@ -1,0 +1,2 @@
+RESULT mode=hogwild threads=128 batch=1 lr=0.05 train_time=45.1091 final_test_acc=0.785 time_to_target=-1 epochs_to_target=-1
+CHECKSUM sum=-449.78823642198455 sumsq=79176.001441946995

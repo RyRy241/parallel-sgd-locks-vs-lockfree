@@ -1,0 +1,2 @@
+RESULT mode=reduction threads=64 batch=128 lr=2 train_time=16.4359 final_test_acc=0.9504 time_to_target=16.4359 epochs_to_target=10
+CHECKSUM sum=-344.56106574612676 sumsq=78473.16459128249

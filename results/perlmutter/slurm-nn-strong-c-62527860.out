@@ -1,0 +1,27 @@
+job 62527860 on nid004252 at Thu Dec  3 11:56:31 AM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn.out
+done  strong/original_p1_r1 (37 s) mode=original threads=1 batch=1 lr=0.2 train_time=33.5211 final_test_acc=0.9532 time_to_target=33.5211 epochs_to_target=2
+done  strong/original_p2_r1 (22 s) mode=original threads=2 batch=1 lr=0.2 train_time=19.1371 final_test_acc=0.9532 time_to_target=19.1371 epochs_to_target=2
+done  strong/original_p4_r1 (14 s) mode=original threads=4 batch=1 lr=0.2 train_time=11.0314 final_test_acc=0.9532 time_to_target=11.0314 epochs_to_target=2
+done  strong/original_p8_r1 (9 s) mode=original threads=8 batch=1 lr=0.2 train_time=7.33901 final_test_acc=0.9532 time_to_target=7.33901 epochs_to_target=2
+done  strong/original_p16_r1 (12 s) mode=original threads=16 batch=1 lr=0.2 train_time=9.81368 final_test_acc=0.9532 time_to_target=9.81368 epochs_to_target=2
+done  strong/original_p32_r1 (15 s) mode=original threads=32 batch=1 lr=0.2 train_time=13.4217 final_test_acc=0.9532 time_to_target=13.4217 epochs_to_target=2
+done  strong/original_p64_r1 (24 s) mode=original threads=64 batch=1 lr=0.2 train_time=21.5134 final_test_acc=0.9532 time_to_target=21.5134 epochs_to_target=2
+done  strong/original_p128_r1 (50 s) mode=original threads=128 batch=1 lr=0.2 train_time=47.6994 final_test_acc=0.9532 time_to_target=47.6994 epochs_to_target=2
+done  strong/original_p1_r2 (36 s) mode=original threads=1 batch=1 lr=0.2 train_time=33.545 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p2_r2 (22 s) mode=original threads=2 batch=1 lr=0.2 train_time=18.9973 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p4_r2 (13 s) mode=original threads=4 batch=1 lr=0.2 train_time=11.098 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p8_r2 (9 s) mode=original threads=8 batch=1 lr=0.2 train_time=7.31363 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p16_r2 (12 s) mode=original threads=16 batch=1 lr=0.2 train_time=9.80647 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p32_r2 (16 s) mode=original threads=32 batch=1 lr=0.2 train_time=13.411 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p64_r2 (24 s) mode=original threads=64 batch=1 lr=0.2 train_time=21.616 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p128_r2 (49 s) mode=original threads=128 batch=1 lr=0.2 train_time=47.2203 final_test_acc=0.8545 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p1_r3 (36 s) mode=original threads=1 batch=1 lr=0.2 train_time=33.4493 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p2_r3 (21 s) mode=original threads=2 batch=1 lr=0.2 train_time=19.1322 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p4_r3 (13 s) mode=original threads=4 batch=1 lr=0.2 train_time=10.9731 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p8_r3 (10 s) mode=original threads=8 batch=1 lr=0.2 train_time=7.39386 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p16_r3 (12 s) mode=original threads=16 batch=1 lr=0.2 train_time=9.83518 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p32_r3 (15 s) mode=original threads=32 batch=1 lr=0.2 train_time=13.3804 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p64_r3 (24 s) mode=original threads=64 batch=1 lr=0.2 train_time=21.7864 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+done  strong/original_p128_r3 (49 s) mode=original threads=128 batch=1 lr=0.2 train_time=47.4332 final_test_acc=0.949 time_to_target=-1 epochs_to_target=-1
+finished at Thu Dec  3 12:05:36 PM PST 2026

@@ -1,0 +1,24 @@
+job 62531082 on nid005824 at Thu Dec  3 12:14:00 PM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn.out
+done  tta/serial_r1 (17 s) mode=serial threads=1 batch=1 lr=0.2 train_time=10.5132 final_test_acc=0.9531 time_to_target=10.5132 epochs_to_target=1.75
+done  tta/locked_p16_r1 (31 s) mode=locked threads=16 batch=1 lr=0.05 train_time=28.8042 final_test_acc=0.9503 time_to_target=28.8042 epochs_to_target=3.5
+done  tta/hogwild_p16_r1 (21 s) mode=hogwild threads=16 batch=1 lr=0.05 train_time=18.3859 final_test_acc=0.9516 time_to_target=18.3859 epochs_to_target=4.25
+done  tta/locked_p64_r1 (87 s) mode=locked threads=64 batch=1 lr=0.05 train_time=83.3081 final_test_acc=0.8645 time_to_target=-1 epochs_to_target=-1
+done  tta/hogwild_p64_r1 (19 s) mode=hogwild threads=64 batch=1 lr=0.05 train_time=16.688 final_test_acc=0.95 time_to_target=16.688 epochs_to_target=4.75
+done  tta/locked_p128_r1 (82 s) mode=locked threads=128 batch=1 lr=0.05 train_time=78.2431 final_test_acc=0.6769 time_to_target=-1 epochs_to_target=-1
+done  tta/hogwild_p128_r1 (43 s) mode=hogwild threads=128 batch=1 lr=0.05 train_time=38.8623 final_test_acc=0.9521 time_to_target=38.8623 epochs_to_target=7.75
+done  tta/serial_r2 (19 s) mode=serial threads=1 batch=1 lr=0.2 train_time=12.0065 final_test_acc=0.9515 time_to_target=12.0065 epochs_to_target=2
+done  tta/locked_p16_r2 (29 s) mode=locked threads=16 batch=1 lr=0.05 train_time=26.7845 final_test_acc=0.9504 time_to_target=26.7845 epochs_to_target=3.25
+done  tta/hogwild_p16_r2 (18 s) mode=hogwild threads=16 batch=1 lr=0.05 train_time=15.014 final_test_acc=0.9511 time_to_target=15.014 epochs_to_target=3.5
+done  tta/locked_p64_r2 (64 s) mode=locked threads=64 batch=1 lr=0.05 train_time=61.3372 final_test_acc=0.9569 time_to_target=61.3372 epochs_to_target=7
+done  tta/hogwild_p64_r2 (39 s) mode=hogwild threads=64 batch=1 lr=0.05 train_time=35.4969 final_test_acc=0.8542 time_to_target=-1 epochs_to_target=-1
+done  tta/locked_p128_r2 (89 s) mode=locked threads=128 batch=1 lr=0.05 train_time=86.6315 final_test_acc=0.6669 time_to_target=-1 epochs_to_target=-1
+done  tta/hogwild_p128_r2 (48 s) mode=hogwild threads=128 batch=1 lr=0.05 train_time=45.1091 final_test_acc=0.785 time_to_target=-1 epochs_to_target=-1
+done  tta/serial_r3 (15 s) mode=serial threads=1 batch=1 lr=0.2 train_time=8.98358 final_test_acc=0.9502 time_to_target=8.98358 epochs_to_target=1.5
+done  tta/locked_p16_r3 (29 s) mode=locked threads=16 batch=1 lr=0.05 train_time=27.1605 final_test_acc=0.9513 time_to_target=27.1605 epochs_to_target=3.25
+done  tta/hogwild_p16_r3 (16 s) mode=hogwild threads=16 batch=1 lr=0.05 train_time=14.0583 final_test_acc=0.9502 time_to_target=14.0583 epochs_to_target=3.25
+done  tta/locked_p64_r3 (89 s) mode=locked threads=64 batch=1 lr=0.05 train_time=85.7056 final_test_acc=0.8722 time_to_target=-1 epochs_to_target=-1
+done  tta/hogwild_p64_r3 (17 s) mode=hogwild threads=64 batch=1 lr=0.05 train_time=15.2575 final_test_acc=0.9533 time_to_target=15.2575 epochs_to_target=4.25
+done  tta/locked_p128_r3 (82 s) mode=locked threads=128 batch=1 lr=0.05 train_time=79.2389 final_test_acc=0.874 time_to_target=-1 epochs_to_target=-1
+done  tta/hogwild_p128_r3 (48 s) mode=hogwild threads=128 batch=1 lr=0.05 train_time=45.0162 final_test_acc=0.8715 time_to_target=-1 epochs_to_target=-1
+finished at Thu Dec  3 12:29:04 PM PST 2026

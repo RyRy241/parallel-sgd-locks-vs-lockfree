@@ -1,0 +1,16 @@
+job 62531103 on nid006411 at Thu Dec  3 12:19:09 PM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/homes/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn_papi.out
+done  counters/serial_close (8 s) mode=serial threads=1 batch=1 lr=0.2 train_time=5.85706 final_test_acc=0.9405 time_to_target=-1 epochs_to_target=-1
+done  counters/locked_p16_close (11 s) mode=locked threads=16 batch=1 lr=0.05 train_time=9.34654 final_test_acc=0.9209 time_to_target=-1 epochs_to_target=-1
+done  counters/hogwild_p16_close (6 s) mode=hogwild threads=16 batch=1 lr=0.05 train_time=4.28189 final_test_acc=0.9238 time_to_target=-1 epochs_to_target=-1
+done  counters/reduction_b512_p16_close (3 s) mode=reduction threads=16 batch=512 lr=2 train_time=0.589025 final_test_acc=0.5688 time_to_target=-1 epochs_to_target=-1
+done  counters/locked_p64_close (11 s) mode=locked threads=64 batch=1 lr=0.05 train_time=8.67795 final_test_acc=0.9232 time_to_target=-1 epochs_to_target=-1
+done  counters/hogwild_p64_close (7 s) mode=hogwild threads=64 batch=1 lr=0.05 train_time=4.75607 final_test_acc=0.9182 time_to_target=-1 epochs_to_target=-1
+done  counters/reduction_b512_p64_close (3 s) mode=reduction threads=64 batch=512 lr=2 train_time=0.689292 final_test_acc=0.5688 time_to_target=-1 epochs_to_target=-1
+done  counters/locked_p128_close (11 s) mode=locked threads=128 batch=1 lr=0.05 train_time=8.19974 final_test_acc=0.9228 time_to_target=-1 epochs_to_target=-1
+done  counters/hogwild_p128_close (9 s) mode=hogwild threads=128 batch=1 lr=0.05 train_time=6.99681 final_test_acc=0.92 time_to_target=-1 epochs_to_target=-1
+done  counters/reduction_b512_p128_close (4 s) mode=reduction threads=128 batch=512 lr=2 train_time=1.14587 final_test_acc=0.5688 time_to_target=-1 epochs_to_target=-1
+done  counters/locked_p64_spread (10 s) mode=locked threads=64 batch=1 lr=0.05 train_time=7.21816 final_test_acc=0.9256 time_to_target=-1 epochs_to_target=-1
+done  counters/hogwild_p64_spread (8 s) mode=hogwild threads=64 batch=1 lr=0.05 train_time=6.55414 final_test_acc=0.917 time_to_target=-1 epochs_to_target=-1
+done  counters/reduction_b512_p64_spread (3 s) mode=reduction threads=64 batch=512 lr=2 train_time=0.71024 final_test_acc=0.5688 time_to_target=-1 epochs_to_target=-1
+finished at Thu Dec  3 12:20:44 PM PST 2026

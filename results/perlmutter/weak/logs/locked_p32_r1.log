@@ -1,0 +1,2 @@
+RESULT mode=locked threads=32 batch=1 lr=0.05 train_time=4.31602 final_test_acc=-1 time_to_target=-1 epochs_to_target=-1
+CHECKSUM sum=74.744002491133614 sumsq=78777.416013509166

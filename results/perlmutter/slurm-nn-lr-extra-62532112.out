@@ -1,0 +1,39 @@
+job 62532112 on nid005179 at Thu Dec  3 12:21:01 PM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn.out
+done  lr/locked_p64_lr0.0125 (19 s) mode=locked threads=64 batch=1 lr=0.0125 train_time=16.4628 final_test_acc=0.9058 time_to_target=-1 epochs_to_target=-1
+done  lr/hogwild_p64_lr0.0125 (11 s) mode=hogwild threads=64 batch=1 lr=0.0125 train_time=9.17786 final_test_acc=0.9032 time_to_target=-1 epochs_to_target=-1
+done  lr/locked_p64_lr0.025 (19 s) mode=locked threads=64 batch=1 lr=0.025 train_time=16.7996 final_test_acc=0.9276 time_to_target=-1 epochs_to_target=-1
+done  lr/hogwild_p64_lr0.025 (10 s) mode=hogwild threads=64 batch=1 lr=0.025 train_time=8.3438 final_test_acc=0.9214 time_to_target=-1 epochs_to_target=-1
+# Learning rates chosen by analysis/pick_lr.py from results/perlmutter/lr
+# (highest test accuracy after the lr-suite runs; accuracy in the comments)
+LR_SERIAL=0.2    # test acc 0.9558
+LR_LOCKED=0.05    # test acc 0.9351
+LR_HOGWILD=0.05    # test acc 0.9325
+LR_REDUCTION_128=2    # test acc 0.9094
+LR_REDUCTION_512=2    # test acc 0.7104
+#
+# all results: mode batch lr final_test_acc
+#   hogwild      1 0.0125 0.9032
+#   hogwild      1 0.025 0.9214
+#   hogwild      1  0.05 0.9325
+#   hogwild      1   0.1 0.6752
+#   hogwild      1   0.2 0.1646
+#   hogwild      1   0.4 0.0982
+#   locked       1 0.0125 0.9058
+#   locked       1 0.025 0.9276
+#   locked       1  0.05 0.9351
+#   locked       1   0.1 0.6763
+#   locked       1   0.2 0.5881
+#   locked       1   0.4 0.0896
+#   reduction  128   0.5 0.8065
+#   reduction  128     1 0.8861
+#   reduction  128     2 0.9094
+#   reduction  128     3 0.8361
+#   reduction  512   0.5 0.0932
+#   reduction  512     1 0.6768
+#   reduction  512     2 0.7104
+#   reduction  512     3 0.6360
+#   serial       1  0.05 0.9410
+#   serial       1   0.1 0.9485
+#   serial       1   0.2 0.9558
+#   serial       1   0.4 0.9515

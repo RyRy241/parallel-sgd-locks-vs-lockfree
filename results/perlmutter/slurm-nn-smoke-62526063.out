@@ -1,0 +1,21 @@
+job 62526063 on nid004126 at Thu Dec  3 11:27:11 AM PST 2026
+OMP_PLACES=cores OMP_PROC_BIND=close REPS=3 BIN=/global/u2/r/ravnjarl/parallel-sgd-locks-vs-lockfree/nn.out
+== correctness checks
+PASS  locked p=1 == serial
+PASS  hogwild p=1 == serial
+PASS  original p=1 ~ serial: relative difference 2.13e-14 (limit 1e-06)
+PASS  reduction b=1 ~ serial: relative difference 1.03e-14 (limit 1e-06)
+PASS  reduction p=2 ~ p=1 (b=64): relative difference 2.04e-15 (limit 1e-09)
+      serial test accuracy on the subset: 0.616
+PASS  original p=2 learns: test acc 0.6160
+PASS  locked p=2 learns: test acc 0.5632
+PASS  hogwild p=2 learns: test acc 0.5578
+PASS  reduction p=2 (b=4, lr=0.4) learns: test acc 0.6396
+All checks passed.
+== one epoch each
+done  smoke/serial (10 s) mode=serial threads=1 batch=1 lr=0.1 train_time=6.81077 final_test_acc=0.9331 time_to_target=-1 epochs_to_target=-1
+done  smoke/locked_p16 (9 s) mode=locked threads=16 batch=1 lr=0.2 train_time=7.36294 final_test_acc=0.9419 time_to_target=-1 epochs_to_target=-1
+done  smoke/hogwild_p16 (13 s) mode=hogwild threads=16 batch=1 lr=0.2 train_time=10.3924 final_test_acc=0.937 time_to_target=-1 epochs_to_target=-1
+done  smoke/original_p16 (10 s) mode=original threads=16 batch=1 lr=0.2 train_time=8.52958 final_test_acc=0.9367 time_to_target=-1 epochs_to_target=-1
+done  smoke/reduction_b512_p16 (3 s) mode=reduction threads=16 batch=512 lr=2 train_time=0.657086 final_test_acc=0.5617 time_to_target=-1 epochs_to_target=-1
+finished at Thu Dec  3 11:28:36 AM PST 2026

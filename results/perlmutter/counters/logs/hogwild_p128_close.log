@@ -1,0 +1,3 @@
+[papi] skipping event DEMAND_DATA_CACHE_FILLS_FROM_SYSTEM:EXT_CACHE_RMT (Event exists, but cannot be counted due to hardware resource limits)
+RESULT mode=hogwild threads=128 batch=1 lr=0.05 train_time=6.99681 final_test_acc=0.92 time_to_target=-1 epochs_to_target=-1
+CHECKSUM sum=-103.49193920704757 sumsq=78824.872537052463

@@ -1,0 +1,3 @@
+tag,mode,threads,batch,lr,seed,rep,n_train,n_test,bind,places,hostname,epoch,progress,interval_time,cum_time,examples,train_loss,train_acc,test_acc,eval_time,flops_per_example,mflops,lock_wait,lock_hold,reduce_time,t_fwd,t_bwd
+weak,locked,128,1,0.05,747,1,59904,10000,close,cores,nid004143,1,1,7.952364934,7.952364934,59904,0.1658327272,0.760032719,,0,1010266,7610.185771,544.2358703,7.921998175,0,0,0
+weak,locked,128,1,0.05,747,1,59904,10000,close,cores,nid004143,2,2,7.647873759,15.60023869,59904,0.1044804667,0.8378572382,,0,1010266,7913.176442,528.3714016,7.618044206,0,0,0

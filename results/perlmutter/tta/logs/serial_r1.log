@@ -1,0 +1,2 @@
+RESULT mode=serial threads=1 batch=1 lr=0.2 train_time=10.5132 final_test_acc=0.9531 time_to_target=10.5132 epochs_to_target=1.75
+CHECKSUM sum=-1337.3604468804956 sumsq=80418.811385594789
